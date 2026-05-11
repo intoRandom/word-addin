@@ -17,7 +17,7 @@
   </Hosts>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="C:\word-addin\index.html" />
+    <SourceLocation DefaultValue="https://intorandom.github.io/word-addin/" />
   </DefaultSettings>
 
   <Permissions>ReadWriteDocument</Permissions>
